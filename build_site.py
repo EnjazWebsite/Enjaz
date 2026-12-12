@@ -1197,7 +1197,11 @@ def nav_dropdown(base=""):
         </div>''')
     return "\n".join(parts)
 
-HEAD_COMMON = '''<link rel="preconnect" href="https://fonts.googleapis.com">
+HEAD_COMMON = '''<script>
+  window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">'''
 
